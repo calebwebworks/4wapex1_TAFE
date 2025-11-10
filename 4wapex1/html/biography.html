@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Exercise1 - Biography</title>
+    <link rel="stylesheet" href="../css/uikit.min.css" />
+    <link rel="stylesheet" href="../css/mystyles.css" />
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header class="uk-section uk-section-small uk-text-center">
+      <img
+        src="../images/8f27ca02-8e82-41c1-982a-b934aaa0bceb.webp"
+        alt="Band Logo"
+        class="header-img"
+      />
+      <h1>Band Name</h1>
+    </header>
+
+    <!-- Navigation Section (UIkit Navbar, Fixed Top) -->
+    <nav class="uk-navbar-container" uk-navbar uk-sticky="top: 0;">
+      <div class="uk-navbar-left">
+        <a class="uk-navbar-item uk-logo" href="#">MySite</a>
+      </div>
+
+      <div class="uk-navbar-right">
+        <!-- Normal nav links (shown on medium screens and up) -->
+        <ul class="uk-navbar-nav uk-visible@m">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../html/biography.html">Biography</a></li>
+          <li><a href="../html/discography.html">Discography</a></li>
+          <li><a href="../html/video.html">Video</a></li>
+        </ul>
+
+        <!-- Hamburger toggle (only shown on small screens) -->
+        <a
+          class="uk-navbar-toggle uk-hidden@m"
+          uk-navbar-toggle-icon
+          href="#offcanvas-nav"
+          uk-toggle
+        ></a>
+      </div>
+    </nav>
+
+    <!-- Offcanvas menu (slides in when hamburger is clicked) -->
+    <div id="offcanvas-nav" uk-offcanvas="flip: true; overlay: true">
+      <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+
+        <ul class="uk-nav uk-nav-default">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../html/biography.html">Biography</a></li>
+          <li><a href="../html/discography.html">Discography</a></li>
+          <li><a href="../html/video.html">Video</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content Section -->
+    <main class="editableregion uk-section uk-section-default uk-padding">
+      <div class="uk-container uk-container-small uk-text-left">
+        <h1 class="uk-text-center">About the Band</h1>
+        <p>
+          <span class="first-letter">B</span>and Name started as a passion
+          project between friends with a love for music and a drive to create
+          something meaningful. From playing small gigs in local bars to
+          performing on bigger stages, our journey has been fueled by raw
+          energy, heartfelt lyrics, and a deep connection with our fans. Drawing
+          inspiration from [Influence 1], [Influence 2], and [Influence 3], our
+          sound blends electrifying guitar riffs, powerful drum beats, and
+          emotionally charged vocals to create music that resonates with people
+          on a personal level.
+        </p>
+        <p>
+          <span class="first-letter">W</span>hat truly makes this journey
+          special is you—our fans. Your support, from singing along at shows to
+          sharing how our songs have impacted your lives, is what drives us to
+          keep pushing forward. With new music on the way, upcoming tour dates,
+          and plenty more to come, we can’t wait to share the next chapter of
+          [Band Name] with you. This is just the beginning—let’s make it
+          unforgettable.
+        </p>
+
+        <h2 class="uk-text-center">Band Members</h2>
+        <ul class="band-list uk-list uk-list-bullet">
+          <li>John Doe – Lead Vocals</li>
+          <li>Jane Smith – Guitar</li>
+          <li>Mike Johnson – Bass</li>
+          <li>Emily Davis – Drums</li>
+        </ul>
+      </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="uk-section uk-section-small uk-text-center">
+      <p>&copy; 2025 Band Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../jquery/jquery-3.7.1.js"></script>
+    <script src="../js/uikit.min.js"></script>
+    <script src="../js/uikit-icons.js"></script>
+  </body>
+</html>

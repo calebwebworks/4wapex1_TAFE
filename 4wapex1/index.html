@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Exercise1 - Home</title>
+    <link rel="stylesheet" href="css/uikit.min.css" />
+    <link rel="stylesheet" href="css/mystyles.css" />
+  </head>
+
+  <body>
+    <!--JS links should always be the last thing in the body-->
+    <!--They must be in this order to work correctly-->
+
+    <!-- Header Section -->
+    <header class="uk-section uk-section-small uk-text-center uk-animation-toggle">
+      <img
+        src="images/8f27ca02-8e82-41c1-982a-b934aaa0bceb.webp"
+        alt="Band Logo"
+        class="header-img uk-animation-shake uk-animation-reverse">
+      
+      <h1>Band Name</h1>
+    </header>
+
+
+<nav class="uk-navbar-container" uk-navbar uk-sticky="top: 0;">
+  <div class="uk-navbar-left">
+    <a class="uk-navbar-item uk-logo" href="#">MySite</a>
+  </div>
+
+  <div class="uk-navbar-right">
+
+    <!-- Normal nav links (shown on medium screens and up) -->
+    <ul class="uk-navbar-nav uk-visible@m">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="html/biography.html">Biography</a></li>
+        <li><a href="html/discography.html">Discography</a></li>
+        <li><a href="html/video.html">Video</a></li>
+    </ul>
+
+    <!-- Hamburger toggle (only shown on small screens) -->
+    <a class="uk-navbar-toggle uk-hidden@m" uk-navbar-toggle-icon href="#offcanvas-nav" uk-toggle title="Close Menu Button"></a>
+  </div>
+</nav>
+
+<!-- Offcanvas menu (slides in when hamburger is clicked) -->
+<div id="offcanvas-nav" uk-offcanvas="flip: true; overlay: true">
+  <div class="uk-offcanvas-bar">
+
+    <button class="uk-offcanvas-close" type="button" uk-close></button>
+
+    <ul class="uk-nav uk-nav-default">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="html/biography.html">Biography</a></li>
+        <li><a href="html/discography.html">Discography</a></li>
+        <li><a href="html/video.html">Video</a></li>
+    </ul>
+
+  </div>
+</div>
+
+
+    <!-- Main Content Section -->
+    <main class="editableregion uk-section uk-section-default">
+      <section class="content uk-container">
+        <div class="uk-child-width-1-2@s uk-grid-medium uk-grid-match uk-grid">
+          <img
+              src="images/download.jpg"
+              alt="Band Image 1"
+              class="band-img"
+            />
+            <img
+              src="images/download1.jpg"
+              alt="Band Image 2"
+              class="band-img"
+            />
+          </div>
+        </div>
+
+        <article class="uk-margin-top">
+          <p>
+            <span class="first-letter">S</span>tep into the world of [Band
+            Name], where music is more than just sound—it’s an experience. Every
+            chord, every lyric, and every beat tells a story, bringing fans
+            together in a way that only music can. Whether you’ve been following
+            our journey since the beginning or just discovered us, this is your
+            ultimate destination for everything [Band Name]. From the latest
+            music releases to behind-the-scenes content, tour updates, and
+            exclusive merchandise, we’re bringing you closer to the music like
+            never before. Get ready to dive into a world of electrifying
+            performances, unforgettable moments, and a community that shares
+            your passion.
+          </p>
+
+          <p>
+            <span class="first-letter">N</span><b>EW MUSIC ALERT!</b> The wait
+            is finally over! We’ve been hard at work in the studio, pouring our
+            hearts into a brand-new collection of songs that we can’t wait for
+            you to hear...
+          </p>
+
+          <p>
+            <span class="first-letter">L</span
+            ><b>IVE SHOWS ARE BACK!</b> There’s nothing like the energy of a
+            live crowd, and we’re beyond excited to announce that we’re hitting
+            the road again! Our upcoming tour, [Tour Name], will take us to
+            cities across the country...
+          </p>
+        </article>
+      </section>
+
+      <form class="uk-form-stacked uk-width-1-2@m uk-align-center uk-padding uk-box-shadow-large uk-border-rounded" style="background-color: #222; color: #fff;">
+      
+      <!-- Name -->
+      <div class="uk-margin">
+        <label class="uk-form-label" for="form-name">FULL NAME</label>
+        <div class="uk-form-controls">
+          <input class="uk-input" id="form-name" type="text" placeholder="Enter your name" required>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="uk-margin">
+        <label class="uk-form-label" for="form-email">EMAIL ADDRESS</label>
+        <div class="uk-form-controls">
+          <input class="uk-input" id="form-email" type="email" placeholder="Enter your email" required>
+        </div>
+      </div>
+
+      <!-- Message -->
+      <div class="uk-margin">
+        <label class="uk-form-label" for="form-message">MESSAGE</label>
+        <div class="uk-form-controls">
+          <textarea class="uk-textarea" id="form-message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="uk-margin uk-text-center">
+        <button class="uk-button uk-button-primary uk-border-pill">Send Message <span uk-icon="icon: chevron-double-right"></span></button>
+      </div>
+
+    </form>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="uk-section uk-section-small uk-text-center">
+      <p>&copy; 2025 Band Name. All rights reserved.</p>
+    </footer>
+
+    <script src="jquery/jquery-3.7.1.js"></script>
+    <script src="js/uikit.min.js"></script>
+    <script src="js/uikit-icons.js"></script>
+  </body>
+</html>

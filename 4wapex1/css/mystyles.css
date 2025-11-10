@@ -1,0 +1,362 @@
+/* ===============================
+   Band Website - mystyles.css
+   =============================== */
+
+/* General Page Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #111;
+  color: #ddd;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Styling */
+header {
+  background: #222;
+  padding: 2vh 5vw;
+}
+
+header img {
+  max-width: 8vw;
+  display: block;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #fff;
+}
+
+h2 {
+  color: #fff;
+}
+
+/* Shake animation keyframes */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Apply shake on hover */
+.uk-shake:hover {
+  animation: shake 0.5s; /* duration of shake */
+  animation-timing-function: ease-in-out;
+}
+
+/* ===============================
+   Navigation (UIkit Overrides)
+   =============================== */
+
+.uk-logo {
+  font-size: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  color: #fff;
+  text-decoration: none;
+}
+
+.uk-logo:hover {
+  color: #ffde76;
+  text-decoration: none;
+}
+
+.uk-navbar-item {
+  padding: 1em;
+}
+
+.uk-navbar-container:not(.uk-navbar-transparent) {
+  background: #333;
+}
+
+.uk-navbar-nav > li > a {
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  transition: color 0.3s;
+  justify-content: center;
+  padding: 0em 2em 0 0;
+}
+
+.uk-navbar-nav > li > a:hover {
+  color: #ffde76;
+  /* Original hover color */
+}
+
+
+/* ===============================
+   Hamburger Menu Styling
+   =============================== */
+
+.uk-navbar-toggle {
+    padding: 30px;
+    color: white;
+}
+
+.uk-navbar-toggle:hover {
+    color: #ffde76;
+}
+
+/* Offcanvas menu link text */
+.uk-offcanvas-bar .uk-nav-default > li > a {
+    color: #fff !important;           /* Normal text color */
+    font-size: 1.2rem !important;     /* Match page text size */
+    margin: 1rem 0 !important;        /* Space between links */
+    display: block !important;
+    transition: color 0.3s !important;
+}
+
+/* Hover effect */
+.uk-offcanvas-bar .uk-nav-default > li > a:hover {
+    color: #FFDE76 !important;        /* Theme color on hover */
+}
+
+.uk-offcanvas-bar .uk-offcanvas-close > svg {
+    width: 1.5rem;   /* Adjust width */
+    height: 1.5rem;  /* Adjust height */
+    stroke-width: 2; /* optional: make the lines thicker */
+}
+
+.uk-offcanvas-bar .uk-offcanvas-close:hover {
+    font-size: 5rem;   /* Increase icon size */
+    color: #FFDE76;      /* Match your page theme */
+}
+
+/* Offcanvas link text styling */
+.uk-offcanvas-bar .uk-nav-default a {
+    font-size: 1.2rem;   /* Bigger text to match page */
+    color: #fff;         /* White text */
+    margin: 0.8rem 0;    /* Add vertical spacing between links */
+    display: block;      /* Ensure spacing applies properly */
+    transition: color 0.3s;
+}
+
+/* Hover effect on links */
+.uk-offcanvas-bar .uk-nav-default a:hover {
+    color: #1e87f0;      /* UIkit primary color hover */
+}
+
+/* Optional: adjust the padding of the offcanvas bar */
+.uk-offcanvas-bar {
+    padding: 2rem;       /* Adds space around menu content */
+    background-color: #222; /* Match dark theme of your page */
+}
+
+
+/* ===============================
+   Main Content Styling
+   =============================== */
+main.editableregion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 90%;
+  margin: 2vh auto;
+  padding: 2vh 2vw;
+  background: #222;
+  border-radius: 1vw;
+  box-shadow: 0 0 2vw rgba(255, 255, 255, 0.1);
+}
+
+.uk-grid-match > img {
+  width: 90%; /* 90% of container width */
+  max-width: 20vw; /* Maximum width based on viewport width */
+  border-radius: 1vw;
+  box-shadow: 0 1vw 2vw rgba(255, 255, 255, 0.2); /* Shadow based on viewport width */
+  padding: 0px;
+  margin: 0 auto;
+}
+
+/* Article Section */
+article {
+  text-align: justify;
+  line-height: 1.5;
+}
+
+p .first-letter {
+  font-size: 2vw;
+  font-weight: bold;
+  color: #ffde76;
+  padding: 0;
+  margin: 0;
+  line-height: normal;
+}
+
+/* Band Images */
+.image-container {
+  gap: 3vw;
+  margin-top: 5vh;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.image-container img {
+  width: 90%;
+  max-width: 20vw;
+  border-radius: 1vw;
+  box-shadow: 0 1vw 2vw rgba(255, 255, 255, 0.2);
+}
+
+/* Footer */
+footer {
+  margin-top: 5vh;
+  padding: 2vh;
+  background: #333;
+  color: #ddd;
+}
+
+/* ===============================
+   Main Page Contact Form Styles
+   =============================== */
+
+/* === Custom UIkit Form Styling for Dark Theme === */
+
+/* Input & Textarea */
+.uk-input,
+.uk-textarea,
+.uk-select {
+  background-color: #333 !important; /* Dark background */
+  color: #fff !important; /* White text */
+  border: 1px solid #555 !important; /* Subtle border */
+  border-radius: 8px !important; /* Rounded corners */
+  transition: all 0.3s ease;
+}
+
+.uk-box-shadow-large {
+  box-shadow: none;
+}
+
+/* On Focus */
+.uk-input:focus,
+.uk-textarea:focus,
+.uk-select:focus {
+  background-color: #444 !important;
+  border-color: #1e87f0 !important; /* UIkit primary blue */
+  box-shadow: 0 0 5px rgba(30, 135, 240, 0.5);
+}
+
+/* Labels */
+.uk-form-label {
+  color: #ddd !important;
+  font-weight: 600;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Button Styling */
+.uk-button-primary {
+  background-color: #1e87f0 !important; /* UIkit primary */
+  border-radius: 30px !important; /* Pill shape */
+  padding: 10px 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.uk-button-primary:hover {
+  background-color: #0f6ecd !important; /* Darker blue on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(30, 135, 240, 0.4);
+}
+
+/* Form Card */
+form.uk-form-stacked {
+  border-radius: 16px;
+}
+
+/* ===============================
+   Biography Page Styles
+   =============================== */
+.band-list {
+  background: #444;
+  color: #ffde76;
+  display: block;
+  text-align: left;
+  padding: 4vh;
+  border-radius: 1vw;
+  max-width: 20vw;
+  margin: 2vh auto;
+}
+
+.text-align {
+  text-align: left;
+}
+
+/* ===============================
+   Discography Page Styles
+   =============================== */
+
+.uk-table th {
+  padding: 16px 12px;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2vh;
+  background-color: #222;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #444;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+th {
+  background-color: #ffde76;
+  color: black;
+}
+
+tr:nth-child(even) {
+  background-color: #333;
+}
+
+tr:hover {
+  background-color: #444;
+}
+
+.cover-img {
+  width: 90%;
+  max-width: 10vw;
+  border-radius: 1vw;
+  box-shadow: 0 1vw 2vw rgba(255, 255, 255, 0.2);
+}
+
+/* ===============================
+   Video Page Styles
+   =============================== */
+
+.uk-card-default {
+  background-color: #222;
+  box-shadow: none;
+}
+
+.uk-margin-large-top {
+  margin-top: 0 !important;
+}
+
+/* ===============================
+   Social Media Icons
+   =============================== */
+
+.uk-button-default {
+  color: white;
+}
+
+.uk-button-group > a:hover {
+  color: #ffde76;
+}

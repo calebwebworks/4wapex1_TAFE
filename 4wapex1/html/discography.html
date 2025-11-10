@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Exercise1 - Discography</title>
+    <link rel="stylesheet" href="../css/uikit.min.css" />
+    <link rel="stylesheet" href="../css/mystyles.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="uk-section uk-section-small uk-text-center">
+      <img
+        src="../images/8f27ca02-8e82-41c1-982a-b934aaa0bceb.webp"
+        alt="Band Logo"
+        class="header-img"
+      />
+      <h1>Band Name</h1>
+    </header>
+
+    <!-- Navigation Section (UIkit Navbar, Fixed Top) -->
+    <nav class="uk-navbar-container" uk-navbar uk-sticky="top: 0;">
+      <div class="uk-navbar-left">
+        <a class="uk-navbar-item uk-logo" href="#">MySite</a>
+      </div>
+
+      <div class="uk-navbar-right">
+        <!-- Normal nav links (shown on medium screens and up) -->
+        <ul class="uk-navbar-nav uk-visible@m">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../html/biography.html">Biography</a></li>
+          <li><a href="../html/discography.html">Discography</a></li>
+          <li><a href="../html/video.html">Video</a></li>
+        </ul>
+
+        <!-- Hamburger toggle (only shown on small screens) -->
+        <a
+          class="uk-navbar-toggle uk-hidden@m"
+          uk-navbar-toggle-icon
+          href="#offcanvas-nav"
+          uk-toggle
+        ></a>
+      </div>
+    </nav>
+
+    <!-- Offcanvas menu (slides in when hamburger is clicked) -->
+    <div id="offcanvas-nav" uk-offcanvas="flip: true; overlay: true">
+      <div class="uk-offcanvas-bar">
+        <button class="uk-offcanvas-close" type="button" uk-close></button>
+
+        <ul class="uk-nav uk-nav-default">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../html/biography.html">Biography</a></li>
+          <li><a href="../html/discography.html">Discography</a></li>
+          <li><a href="../html/video.html">Video</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Section -->
+    <main class="uk-container uk-margin-large-top">
+      <h1 class="uk-text-center"><span>Discography</span></h1>
+
+      <div class="uk-overflow-auto">
+        <table class="uk-table uk-table-divider uk-table-middle">
+          <thead>
+            <tr>
+              <th>Album</th>
+              <th>Year</th>
+              <th>Genre</th>
+              <th>Tracks</th>
+              <th>Cover</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Album 1</td>
+              <td>2022</td>
+              <td>Pop</td>
+              <td>12</td>
+              <td>
+                <img
+                  src="../images/albumcover1.webp"
+                  class="uk-border-rounded"
+                  style="max-width: 80px"
+                  alt="album cover 1"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Album 2</td>
+              <td>2021</td>
+              <td>Rock</td>
+              <td>10</td>
+              <td>
+                <img
+                  src="../images/albumcover3.jpg"
+                  class="uk-border-rounded"
+                  style="max-width: 80px"
+                  alt="album cover 2"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Album 3</td>
+              <td>2020</td>
+              <td>Hip Hop</td>
+              <td>14</td>
+              <td>
+                <img
+                  src="../images/albumcover2.jpg"
+                  class="uk-border-rounded"
+                  style="max-width: 80px"
+                  alt="album cover 3"
+                />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="uk-section uk-section-small uk-text-center">
+      <p>&copy; 2025 Band Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../jquery/jquery-3.7.1.js"></script>
+    <script src="../js/uikit.min.js"></script>
+    <script src="../js/uikit-icons.js"></script>
+  </body>
+</html>
